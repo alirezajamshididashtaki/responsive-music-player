@@ -1,3 +1,4 @@
+
 # 🎵 Responsive German Music Player
 
 A modern and responsive music player built with **HTML5, CSS3, and JavaScript**.
@@ -5,6 +6,10 @@ A modern and responsive music player built with **HTML5, CSS3, and JavaScript**.
 The project features a clean and user-friendly interface in German, while song titles and artist names remain in English.
 
 Designed to provide a smooth music-listening experience across desktop, tablet, and mobile devices.
+
+## 🌐 Live Demo
+
+**[🎧 View Live Music Player](https://alirezajamshididashtaki.github.io/responsive-music-player/)**
 
 ---
 
@@ -32,7 +37,7 @@ This project is a responsive web-based music player created to practice front-en
 ### 🌐 Front-End Development
 
 | Technology | Purpose |
-|:---:|---|
+| :--------: | ------- |
 | HTML5 | Page structure and audio elements |
 | CSS3 | Styling and responsive design |
 | JavaScript | Music player functionality and DOM manipulation |
@@ -40,7 +45,7 @@ This project is a responsive web-based music player created to practice front-en
 ### ⚙️ Tools & Technologies
 
 | Tool | Purpose |
-|:---:|---|
+| :--: | ------- |
 | Font Awesome | Icons |
 | Git | Version control |
 | GitHub | Source code hosting |
@@ -92,6 +97,10 @@ Die Benutzeroberfläche ist auf Deutsch gestaltet, während die Songtitel und K�
 
 Das Ziel ist ein übersichtliches und benutzerfreundliches Musikerlebnis auf Desktop-, Tablet- und Mobilgeräten.
 
+## 🌐 Live-Demo
+
+**[🎧 Musikplayer online ansehen](https://alirezajamshididashtaki.github.io/responsive-music-player/)**
+
 ## ✨ Funktionen
 
 - 🎧 Musik abspielen und pausieren
@@ -110,7 +119,7 @@ Das Ziel ist ein übersichtliches und benutzerfreundliches Musikerlebnis auf Des
 ### 🌐 Front-End-Entwicklung
 
 | Technologie | Verwendung |
-|:---:|---|
+| :---------: | ---------- |
 | HTML5 | Seitenstruktur und Audio-Elemente |
 | CSS3 | Gestaltung und responsives Design |
 | JavaScript | Musikplayer-Funktionen und DOM-Manipulation |
@@ -118,7 +127,7 @@ Das Ziel ist ein übersichtliches und benutzerfreundliches Musikerlebnis auf Des
 ### ⚙️ Tools und Technologien
 
 | Tool | Verwendung |
-|:---:|---|
+| :--: | ---------- |
 | Font Awesome | Symbole und Icons |
 | Git | Versionsverwaltung |
 | GitHub | Hosting des Quellcodes |
@@ -169,10 +178,8 @@ Anschließend den Projektordner öffnen und die Datei `index.html` im Browser st
 
 ---
 
-<p align="center">
-  ⭐ If you like this project, don't forget to give it a star!
-  <br>
-  ⭐ Wenn dir dieses Projekt gefällt, freue ich mich über einen Stern!
-  <br><br>
-  Thanks for visiting! / Vielen Dank für deinen Besuch! 🎧
-</p>
+⭐ If you like this project, don't forget to give it a star!
+
+⭐ Wenn dir dieses Projekt gefällt, freue ich mich über einen Stern!
+
+Thanks for visiting! / Vielen Dank für deinen Besuch! 🎧
